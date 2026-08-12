@@ -1,11 +1,9 @@
-from flask import flask
 from snake import Snake
 from turtle import Screen
 import time
 from Food import Food
 from Scoreboard import Scoreboard
 
-app=flask(__name__)
 
 
 screen = Screen()
